@@ -14,12 +14,14 @@ Welcome to the G00342279ProjectApp wiki! For my project, I went through several 
 The following pages in the app pertain to the above specifications:
 
 - **_The app must run_** - The app does indeed run.
-- **_The built-in data binding properties_** - 
+- **_The built-in data binding properties_** - All pages sample data binding, by declaring the title of the page in the .ts file and using string interpolation on the .html page, for example. Event binding was used on the notes page, to alert the user that the note has been saved.
 - **_A NavController_** - The app is able to navigate between several pages.
 - **_Ionic Native/Cordova plugin_** - The geolocation page utilises a Geolocation plugin to get the user's longitude and latitude.
 - **_Read JSON data from an external URL_** - The news page successfully reads in and displays JSON data from an external URL.
 - **_Data Persistence_** - The notes page exhibits data persistence by saving a user input and displaying it on the page indefinitely.
-- **_The app must be structured in a standard, organised, and consistent fashion_** - 
-- **_There must be a comment for each non-obvious line of code_** - 
-- **_App was created using ionic start G00123456 template_** - 
-- **_A user guide should be added to the wiki section of the project GitHub repository_** -
+- **_The app must be structured in a standard, organised, and consistent fashion_** - Each page is relevant to the main purpose of the app. Each page serves a purpose in terms of being a utility to the user. 
+- **_There must be a comment for each non-obvious line of code_** - There are multiple comments explaining what various functions and lines of code do.
+- **_App was created using ionic start G00123456 template_** - As seen from the below picture, app was created using the student's ID number.
+- **_A user guide should be added to the wiki section of the project GitHub repository_** - The below user guide meets this requirement.
+
+Please feel free to navigate between pages to learn how each page in the app works.
