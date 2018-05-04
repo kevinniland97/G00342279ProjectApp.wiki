@@ -24,4 +24,6 @@ The following pages in the app pertain to the above specifications:
 - **_App was created using ionic start G00123456 template_** - As seen from the below picture, app was created using the student's ID number.
 - **_A user guide should be added to the wiki section of the project GitHub repository_** - The below user guide meets this requirement.
 
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture11.PNG)
+
 Please feel free to navigate between pages to learn how each page in the app works.
