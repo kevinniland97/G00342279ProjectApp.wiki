@@ -1,0 +1,5 @@
+The 'Notes page' allows the user to input a note and save it to local storage. It will then alert the user that the note has been saved, and will also display the note on the page. Once the user enters a note in the textbox, it will save the input to a variable and save it to local storage. It will then print the saved note on the page through the use of a different variable, by getting the note from storage through a different function. In the same function, it will alert the user that the note has been successfully saved. The Notes page utilises data persistence to display the note between views and even when the app has been 'closed' and 'reopened'. Below are image(s) showing the Notes page in action: 
+
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture3.PNG)
+
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture4.PNG)
