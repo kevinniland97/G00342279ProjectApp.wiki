@@ -1,0 +1,5 @@
+The 'Geolocation page' allows the user to view their position, in terms of longitude and latitude. It uses a plugin to achieve this. In the constructor, on the .ts page, the longitude and latitude is gotten through a getCurrentPosition method. Inside this, the longitude and latitude are saved to variables. On the same page, the function printGeolocation hides/unhides the longitude and longitude from the user until they press an appropriate button. On the .html page, the longitude and latitude are printed on the screen using the aformentioned variables. Below are image(s) showing the page in action: 
+
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture5.PNG)
+
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture6.PNG)
