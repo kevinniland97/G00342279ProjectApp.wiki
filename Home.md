@@ -14,9 +14,9 @@ Welcome to the G00342279ProjectApp wiki! For my project, I went through several 
 The following pages in the app pertain to the above specifications:
 
 - **_The app must run_** - The app does indeed run.
-- **_The built-in data binding properties_ ** - 
-- **_A NavController_ ** - The app is able to navigate between several pages.
-- **_Ionic Native/Cordova plugin_ ** - The geolocation page utilises a Geolocation plugin to get the user's longitude and latitude.
+- **_The built-in data binding properties_** - 
+- **_A NavController_** - The app is able to navigate between several pages.
+- **_Ionic Native/Cordova plugin_** - The geolocation page utilises a Geolocation plugin to get the user's longitude and latitude.
 - **_Read JSON data from an external URL_** - The news page successfully reads in and displays JSON data from an external URL.
 - **_Data Persistence_** - The notes page exhibits data persistence by saving a user input and displaying it on the page indefinitely.
 - **_The app must be structured in a standard, organised, and consistent fashion_** - 
