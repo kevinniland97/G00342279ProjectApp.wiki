@@ -1,0 +1,3 @@
+The 'News page' allows the user to view the most recent headlines for the country of Ireland. It reads in JSON data from an external URL, stores that data in an array (newsStories), and then displays the title of the article, a relevant image, and the link to the aforementioned article. This is achieved through a ngFor statement. The news data is retrieved from the news-service.ts page from the GetNewsData() function. Below are image(s) showing the News page in action:
+
+![](https://github.com/kevinniland97/G00342279ProjectApp/blob/master/src/assets/imgs/Capture2.PNG)
